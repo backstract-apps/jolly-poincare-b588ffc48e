@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: jolly-poincare-b588ffc48e-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: jolly-poincare-b588ffc48e
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
